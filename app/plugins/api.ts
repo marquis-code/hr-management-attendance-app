@@ -10,7 +10,6 @@ export default defineNuxtPlugin((nuxtApp) => {
     }
   })
 
-  // Auth interceptor
   api.interceptors.request.use((config) => {
     const token = localStorage.getItem('token')
     if (token) {

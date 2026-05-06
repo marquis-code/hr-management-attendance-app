@@ -1,7 +1,6 @@
 <template>
     <div class="mb-2">
       <div class="relative input-container" ref="containerRef">
-        <!-- Floating Label -->
         <label
           :for="inputId"
           :class="[
@@ -12,7 +11,6 @@
           {{ label }}
         </label>
   
-        <!-- Select trigger -->
         <div
           @click="toggleDropdown"
           :class="[
@@ -24,13 +22,11 @@
           ]"
         >
           <span class="text-[#1A1A1B]">
-            <!-- Custom selected label slot -->
             <slot 
               v-if="slots['selected-label'] && selectedOption" 
               name="selected-label" 
               :option="selectedOption"
             />
-            <!-- Default selected label -->
             <template v-else>
               {{ selectedLabel || placeholder }}
             </template>
